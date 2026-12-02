@@ -60,7 +60,7 @@ Muster:
 |---|---|---|
 | typ | Abkürzung für den Ressourcentyp | rg, vnet, snet, nsg, vm, pip, ng, st |
 | projekt | Abkürzung für den Namen der Firma | mblick |
-| rolle | Aufgabe der Ressource. Nur wenn es zwei Ressourcen vom gleichen Typ gibt | web, intern |
+| rolle | Aufgabe der Ressource. Nur wenn es zwei Ressourcen vom gleichen Typ gibt | web, intern, nat |
 | umgebung | die Umgebung | test, prod |
 | region | Azure-Region Germany West Central | gwc |
 | nn | Nummer, wenn es mehrere gibt | 01, 02, 03 |
@@ -139,6 +139,16 @@ Warum diese Adressen:
 - Sie sind einfach zu lesen: Die zweite Zahl zeigt die Umgebung (10 = Test, 20 = Produktiv), die dritte Zahl zeigt das Subnetz.
 - Die drei Adressräume überschneiden sich nicht. Das ist wichtig, wenn man die VNets später verbinden will.
 - Private Adressen kosten nichts. Deshalb sind die Adressräume groß. Einen Adressraum später zu vergrößern ist schwierig.
+
+## Architektur
+
+![Architektur](bilder/architektur.png)
+
+Das Bild zeigt die zwei Umgebungen. Test und Produktiv haben den gleichen Aufbau: ein VNet mit zwei Subnetzen, zwei VMs, ein NAT Gateway und einen Storage Account.
+
+Aus dem Internet ist nur der Webserver erreichbar. Der interne Server hat keine öffentliche IP-Adresse. Er ist nur vom Webserver über Port 80 erreichbar.
+
+Der interne Server kommt über das NAT Gateway ins Internet, aber nur ausgehend. Von außen kommt niemand zum internen Server.
 
 ## NSG-Regeln
 

@@ -1,0 +1,237 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="hPWs3vo-8yTx5nyPv5kD" name="Page-2">
+    <mxGraphModel dx="3062" dy="815" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9CA3AF;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3F4F6;" value="" vertex="1">
+          <mxGeometry height="1261" width="2141" x="-106" y="432" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-7" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/general/Subscriptions.svg;points=[[0.498,0.003,0],[0.502,0.998,0],[0.22,0.5,0],[0.78,0.5,0],[0.979,0.258,0],[0.657,0.91,0],[0.343,0.91,0],[0.025,0.253,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="51" width="31.61" x="-88" y="454" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Subscription" vertex="1">
+          <mxGeometry height="30" width="106" x="-35" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9CA3AF;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3F4F6;dashed=1;" value="" vertex="1">
+          <mxGeometry height="1083" width="962" x="-58" y="539" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-11" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/ResourceGroup.svg;points=[[0.499,0,0],[0.5,1,0],[0.003,0.502,0],[0.998,0.5,0],[0.967,0.11,0],[0.967,0.89,0],[0.033,0.89,0],[0.03,0.113,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="37.5" x="-17" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="rg-mblick-test-gwc-01" vertex="1">
+          <mxGeometry height="30" width="166" x="42" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9CA3AF;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3F4F6;" value="" vertex="1">
+          <mxGeometry height="691" width="894" x="-17" y="647" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-18" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Virtual_Networks_Classic.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.498,0],[1,0.498,0],[0.722,0.005,0],[0.712,0.999,0],[0.288,0.999,0],[0.283,0.001,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="50.25" x="10" y="679" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="vnet-mblick-test-gwc-01&lt;div&gt;10.10.0.0/16&lt;/div&gt;" vertex="1">
+          <mxGeometry height="63" width="181" x="77" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9CA3AF;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3F4F6;" value="" vertex="1">
+          <mxGeometry height="508" width="359" x="34" y="763" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-21" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Subnet.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.498,0],[1,0.498,0],[0.717,0.001,0],[0.712,0.999,0],[0.288,0.999,0],[0.283,0.001,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="50.1" x="49" y="779" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="snet-mblick-web-test-gwc-01&lt;div&gt;10.10.1.0/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="223" x="115" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-23" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Network_Security_Groups.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.997,0.5,0],[0.99,0.125,0],[0.86,0.752,0],[0.149,0.762,0],[0.01,0.125,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="45.54" width="37.5" x="49" y="1207.23" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="nsg-mblick-web-test-gwc-01" vertex="1">
+          <mxGeometry height="30" width="212.5" x="98.6" y="1215" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-26" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/compute/Virtual_Machine.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.5,0],[0.985,0.006,0],[0.75,1,0],[0.25,1,0],[0.015,0.006,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="92" width="99.18" x="164" y="878" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="vm-mblick-web-test-gwc-01&lt;div&gt;Linux&lt;/div&gt;" vertex="1">
+          <mxGeometry height="51" width="212.5" x="107.25" y="987" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-29" edge="1" parent="1" source="qfamO4Wq3BwgnLAcjOpP-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#6B7280;strokeWidth=1.25;fontSize=11;fontColor=#4B5563;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qfamO4Wq3BwgnLAcjOpP-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-30" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Public_IP_Addresses.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.5,0],[0.985,0.007,0],[0.985,0.993,0],[0.015,0.993,0],[0.015,0.007,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="50" x="189" y="1086" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="pip-mblick-web-test-gwc-01" vertex="1">
+          <mxGeometry height="30" width="198" x="115" y="1137" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-35" edge="1" parent="1" source="qfamO4Wq3BwgnLAcjOpP-30" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;strokeColor=#6B7280;strokeWidth=1.25;fontSize=11;fontColor=#4B5563;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qfamO4Wq3BwgnLAcjOpP-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9CA3AF;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3F4F6;" value="" vertex="1">
+          <mxGeometry height="508" width="359" x="474.25" y="763" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-37" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Subnet.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.498,0],[1,0.498,0],[0.717,0.001,0],[0.712,0.999,0],[0.288,0.999,0],[0.283,0.001,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="50.1" x="489.25" y="779" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="snet-mblick-intern-test-gwc-01&lt;div&gt;10.10.2.0/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="226.75" x="555.25" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-114" edge="1" parent="1" source="qfamO4Wq3BwgnLAcjOpP-41" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6B7280;strokeWidth=1.25;fontSize=11;fontColor=#4B5563;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qfamO4Wq3BwgnLAcjOpP-59">
+          <mxGeometry relative="1" x="0.4813" as="geometry">
+            <Array as="points">
+              <mxPoint x="808.6" y="924" />
+              <mxPoint x="808.6" y="1517" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-41" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/compute/Virtual_Machine.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.5,0],[0.985,0.006,0],[0.75,1,0],[0.25,1,0],[0.015,0.006,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="92" width="99.18" x="604.25" y="878" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="vm-mblick-intern-test-gwc-01&lt;div&gt;Windows&lt;/div&gt;" vertex="1">
+          <mxGeometry height="51" width="212.5" x="547.5" y="987" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-53" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=#6B7280;strokeWidth=1.25;fontSize=11;fontColor=#4B5563;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="656" y="1237.23" as="sourcePoint" />
+            <mxPoint x="656" y="1237.23" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-57" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/storage/Storage_Accounts.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.5,0],[0.985,0.007,0],[0.985,0.993,0],[0.015,0.993,0],[0.015,0.007,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="67" width="83.75" x="8.630000000000003" y="1379" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="stmblicktestgwc01" vertex="1">
+          <mxGeometry height="30" width="149" x="-24" y="1453" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-120" edge="1" parent="1" source="qfamO4Wq3BwgnLAcjOpP-59" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6B7280;strokeWidth=1.25;fontSize=11;fontColor=#4B5563;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qfamO4Wq3BwgnLAcjOpP-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-59" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/NAT.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.5,0],[0.758,0.242,0],[0.758,0.758,0],[0.242,0.758,0],[0.242,0.242,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="68" width="68" x="518.87" y="1483" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-121" edge="1" parent="1" source="qfamO4Wq3BwgnLAcjOpP-60" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6B7280;strokeWidth=1.25;fontSize=11;fontColor=#4B5563;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qfamO4Wq3BwgnLAcjOpP-101">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-60" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Public_IP_Addresses.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.5,0],[0.985,0.007,0],[0.985,0.993,0],[0.015,0.993,0],[0.015,0.007,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="50" x="281.87" y="1497" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="pip-mblick-nat-test-gwc-01" vertex="1">
+          <mxGeometry height="30" width="204" x="204.87" y="1557" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="ng-mblick-test-gwc-01" vertex="1">
+          <mxGeometry height="30" width="181" x="462.37" y="1557" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-103" edge="1" parent="1" source="qfamO4Wq3BwgnLAcjOpP-101" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6B7280;strokeWidth=1.25;fontSize=11;fontColor=#4B5563;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qfamO4Wq3BwgnLAcjOpP-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-101" parent="1" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/internet_cloud.svg;points=[[0.522,0,0],[0.57,1,0],[0,0.562,0],[1,0.556,0],[0.905,0.274,0],[0.917,0.785,0],[0.1,0.872,0],[0.14,0.151,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="73" width="115.87" x="-417.00000000000006" y="887.5" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-116" edge="1" parent="1" source="qfamO4Wq3BwgnLAcjOpP-26" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6B7280;strokeWidth=1.25;fontSize=11;fontColor=#4B5563;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="qfamO4Wq3BwgnLAcjOpP-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-122" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Port 80;&amp;nbsp;&lt;div&gt;Port 22 nur IT-Admins&lt;/div&gt;" vertex="1">
+          <mxGeometry height="51" width="181" x="-296" y="933" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-124" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Port 80" vertex="1">
+          <mxGeometry height="30" width="79" x="394" y="887.5" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-125" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="nur ausgehend" vertex="1">
+          <mxGeometry height="30" width="115.87" x="-18.99999999999989" y="1537" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-126" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Internet" vertex="1">
+          <mxGeometry height="30" width="115.87" x="-417" y="843" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-128" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Network_Security_Groups.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.997,0.5,0],[0.99,0.125,0],[0.86,0.752,0],[0.149,0.762,0],[0.01,0.125,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="45.54" width="37.5" x="489.25" y="1207.23" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-129" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="nsg-mblick-intern-test-gwc-01" vertex="1">
+          <mxGeometry height="30" width="212.5" x="545" y="1215" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-130" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9CA3AF;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3F4F6;dashed=1;" value="" vertex="1">
+          <mxGeometry height="1083" width="962" x="1024" y="539" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-131" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9CA3AF;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3F4F6;" value="" vertex="1">
+          <mxGeometry height="691" width="894" x="1065" y="647" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-132" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="vnet-mblick-prod-gwc-01&lt;div&gt;10.20.0.0/16&lt;/div&gt;" vertex="1">
+          <mxGeometry height="63" width="195" x="1154" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-133" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9CA3AF;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3F4F6;" value="" vertex="1">
+          <mxGeometry height="508" width="359" x="1116" y="763" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-134" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="snet-mblick-web-prod-gwc-01&lt;div&gt;10.20.1.0/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="223" x="1197" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-135" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="nsg-mblick-web-prod-gwc-01" vertex="1">
+          <mxGeometry height="30" width="212.5" x="1192.75" y="1215" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-136" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/compute/Virtual_Machine.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.5,0],[0.985,0.006,0],[0.75,1,0],[0.25,1,0],[0.015,0.006,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="92" width="99.18" x="1246" y="878" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-137" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="vm-mblick-web-prod-gwc-01&lt;div&gt;Linux&lt;/div&gt;" vertex="1">
+          <mxGeometry height="51" width="216.75" x="1187.12" y="987" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-138" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="pip-mblick-web-prod-gwc-01" vertex="1">
+          <mxGeometry height="30" width="204" x="1197" y="1137" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-139" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9CA3AF;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F3F4F6;" value="" vertex="1">
+          <mxGeometry height="508" width="359" x="1550" y="763" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-143" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/compute/Virtual_Machine.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.5,0],[0.985,0.006,0],[0.75,1,0],[0.25,1,0],[0.015,0.006,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="92" width="99.18" x="1678.42" y="878" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-144" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="vm-mblick-intern-prod-gwc-01&lt;div&gt;Windows&lt;/div&gt;" vertex="1">
+          <mxGeometry height="51" width="220.65" x="1622.22" y="987" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-146" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/NAT.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.5,0],[1,0.5,0],[0.758,0.242,0],[0.758,0.758,0],[0.242,0.758,0],[0.242,0.242,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="68" width="68" x="1600.87" y="1483" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-147" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Public_IP_Addresses.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.5,0],[0.985,0.007,0],[0.985,0.993,0],[0.015,0.993,0],[0.015,0.007,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="50" x="1363.87" y="1497" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-148" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="pip-mblick-nat-prod-gwc-01" vertex="1">
+          <mxGeometry height="30" width="204" x="1286.87" y="1557" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-149" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="ng-mblick-prod-gwc-01" vertex="1">
+          <mxGeometry height="30" width="181" x="1544.37" y="1557" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-152" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Network_Security_Groups.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.997,0.5,0],[0.99,0.125,0],[0.86,0.752,0],[0.149,0.762,0],[0.01,0.125,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="45.54" width="37.5" x="1563.42" y="1207.23" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-153" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="nsg-mblick-intern-prod-gwc-01" vertex="1">
+          <mxGeometry height="30" width="226.75" x="1619.17" y="1215" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-154" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/ResourceGroup.svg;points=[[0.499,0,0],[0.5,1,0],[0.003,0.502,0],[0.998,0.5,0],[0.967,0.11,0],[0.967,0.89,0],[0.033,0.89,0],[0.03,0.113,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="37.5" x="1065" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-155" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="rg-mblick-prod-gwc-01" vertex="1">
+          <mxGeometry height="30" width="172" x="1134" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-157" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Virtual_Networks_Classic.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.498,0],[1,0.498,0],[0.722,0.005,0],[0.712,0.999,0],[0.288,0.999,0],[0.283,0.001,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="50.25" x="1083.75" y="679" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-158" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Subnet.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.498,0],[1,0.498,0],[0.717,0.001,0],[0.712,0.999,0],[0.288,0.999,0],[0.283,0.001,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="50.1" x="1130.5" y="779" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-159" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Public_IP_Addresses.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.5,0],[0.985,0.007,0],[0.985,0.993,0],[0.015,0.993,0],[0.015,0.007,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="50" x="1279" y="1086" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-161" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/storage/Storage_Accounts.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.998,0.5,0],[0.985,0.007,0],[0.985,0.993,0],[0.015,0.993,0],[0.015,0.007,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="67" width="83.75" x="1096.85" y="1372" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-162" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="stmblickprodgwc01" vertex="1">
+          <mxGeometry height="30" width="149" x="1065" y="1453" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-163" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Network_Security_Groups.svg;points=[[0.5,0,0],[0.5,1,0],[0.003,0.5,0],[0.997,0.5,0],[0.99,0.125,0],[0.86,0.752,0],[0.149,0.762,0],[0.01,0.125,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="45.54" width="37.5" x="1130.5" y="1207.23" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-167" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Gleiche Regeln wie in Test" vertex="1">
+          <mxGeometry height="37" width="316.37" x="1353.82" y="1640" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-172" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="snet-mblick-web-intern-gwc-01&lt;div&gt;10.20.2.0/24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="40" width="223" x="1639" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-173" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Subnet.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.498,0],[1,0.498,0],[0.717,0.001,0],[0.712,0.999,0],[0.288,0.999,0],[0.283,0.001,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="50.1" x="1568" y="779" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
