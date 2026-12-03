@@ -1,0 +1,11 @@
+# Compiled Bicep output (source is the .bicep file)
+bicep/**/*.json
+
+# Local editor settings
+.vscode/
+
+# draw.io backup files
+*.bkp
+
+# Script output
+out/
