@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram id="hPWs3vo-8yTx5nyPv5kD" name="Page-2">
-    <mxGraphModel dx="3062" dy="815" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="3151" dy="839" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -225,7 +225,7 @@
         <mxCell id="qfamO4Wq3BwgnLAcjOpP-167" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="Gleiche Regeln wie in Test" vertex="1">
           <mxGeometry height="37" width="316.37" x="1353.82" y="1640" as="geometry" />
         </mxCell>
-        <mxCell id="qfamO4Wq3BwgnLAcjOpP-172" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="snet-mblick-web-intern-gwc-01&lt;div&gt;10.20.2.0/24&lt;/div&gt;" vertex="1">
+        <mxCell id="qfamO4Wq3BwgnLAcjOpP-172" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;fontColor=#1B1F24;" value="snet-mblick-intern-prod-gwc-01&lt;div&gt;10.20.2.0/24&lt;/div&gt;" vertex="1">
           <mxGeometry height="40" width="223" x="1639" y="774" as="geometry" />
         </mxCell>
         <mxCell id="qfamO4Wq3BwgnLAcjOpP-173" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Subnet.svg;points=[[0.5,0,0],[0.5,1,0],[0,0.498,0],[1,0.498,0],[0.717,0.001,0],[0.712,0.999,0],[0.288,0.999,0],[0.283,0.001,0]];labelPerimeter=1;" value="" vertex="1">
