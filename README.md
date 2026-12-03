@@ -1,6 +1,6 @@
 # Azure-Umgebung mit Bicep und PowerShell
 
-Die Sprachhaus Mainblick GmbH ist eine fiktive Firma. Sie bietet Online-Kurse für Deutsch und Englisch und andere Bildungsprogramme an.
+Die Sprachhaus Mainblick GmbH ist eine fiktive Sprachschule in Frankfurt am Main. Sie bietet Deutsch- und Englischkurse für Erwachsene an.
 
 Für diese Firma wird eine Azure-Umgebung aufgebaut. Es gibt zwei Umgebungen: In der Test-Umgebung werden Änderungen zuerst getestet. Die Produktiv-Umgebung ist für die Kunden öffentlich erreichbar.
 
