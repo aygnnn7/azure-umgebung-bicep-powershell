@@ -167,3 +167,23 @@ Eingehende Regeln für die Testumgebung:
 |---|---|---|---|---|
 | Subnetz web | Subnetz intern | 80 | Erlauben | Die Webseite holt die Kursdaten vom internen Server. |
 | VNet (alles andere) | Subnetz intern | alle | Verweigern | Der interne Server soll nur vom Webserver erreichbar sein, und nur über Port 80. |
+
+
+## Kostenschätzung
+
+Die Tabelle zeigt die geschätzten Kosten für eine Umgebung im Dauerbetrieb, also 730 Stunden pro Monat. Die Preise kommen aus dem Azure-Preisrechner (Dezember 2026, nutzungsbasierte Bezahlung, Region Germany West Central).
+
+| Ressource | Annahme | Kosten pro Monat |
+|---|---|---|
+| Linux-VM (web) | D2ads v6, 2 vCPU, 8 GB RAM | 91,83 € |
+| Windows-VM (intern) | D2ads v6, mit Windows-Lizenz | 153,05 € |
+| 2 Disks | Standard SSD, 32 GB | 4,74 € |
+| 2 Public IPs | Standard, statisch | 6,65 € |
+| NAT Gateway | 10 GB Daten | 30,35 € |
+| Storage Account | 50 GB, LRS, Hot | 1,92 € |
+| Backup | nur die Windows-VM, LRS | 5,74 € |
+| **Summe** | | **294,28 €** |
+
+Am teuersten sind die zwei VMs. Die Windows-VM kostet mehr, weil die Lizenz im Preis enthalten ist. In meiner Subscription war die günstigere B-Serie nicht verfügbar. Deshalb habe ich die kleinste Größe aus der D-Serie genommen.
+
+Im Projekt laufen die VMs und das NAT Gateway nur während der Tests. Danach lösche ich sie. Die echten Kosten vom Projekt stehen am Ende in der README.
