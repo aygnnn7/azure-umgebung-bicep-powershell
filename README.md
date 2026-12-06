@@ -4,7 +4,7 @@ Die Sprachhaus Mainblick GmbH ist eine fiktive Sprachschule in Frankfurt am Main
 
 Für diese Firma wird eine Azure-Umgebung aufgebaut. Es gibt zwei Umgebungen: In der Test-Umgebung werden Änderungen zuerst getestet. Die Produktiv-Umgebung ist für die Kunden öffentlich erreichbar.
 
-**Status:** in Arbeit
+**Status:** Teil 1 – Grundlage: in Arbeit
 
 ## Architektur
 
