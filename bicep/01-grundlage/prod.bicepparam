@@ -8,3 +8,21 @@ param tags = {
   Abteilung: 'IT'
   Verantwortlich: 'IT-Admins'
 }
+
+param budgetConfig = {
+  deployBudget: false 
+  budgetAmount: 0
+  budgetName: ''
+  startDate: ''
+}
+
+
+param policyConfig = {
+  allowedLocations: ['germanywestcentral']
+  policyAssignmentName: 'allow-gwc'
+}
+
+param lockConfig = {
+  deployLock: true
+  lockName: 'lock-mblick-prod-gwc-01'
+}
