@@ -16,7 +16,8 @@ type BudgetConfigType = {
 type PolicyConfig = {
   policyAssignmentName: string
   allowedLocations: array
-
+  vmSkuPolicyAssignmentName: string
+  allowedVmSkus: array
 }
 
 type LockConfig = {
@@ -48,8 +49,9 @@ module policy './policy.bicep' = {
   scope: rg
   params: {
     allowedLocations: policyConfig.allowedLocations
-
     policyAssignmentName: policyConfig.policyAssignmentName
+    vmSkuPolicyAssignmentName: policyConfig.vmSkuPolicyAssignmentName
+    allowedVmSkus: policyConfig.allowedVmSkus
   }
 }
 

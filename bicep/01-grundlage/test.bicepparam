@@ -18,6 +18,8 @@ param budgetConfig = {
 param policyConfig = {
   allowedLocations: ['germanywestcentral']
   policyAssignmentName: 'allow-gwc'
+  vmSkuPolicyAssignmentName: 'allow-vm-sku'
+  allowedVmSkus: ['Standard_D2ads_v6']
 }
 param lockConfig = {
   deployLock: false
