@@ -2,7 +2,6 @@ targetScope = 'subscription'
 param resourceGroupName string
 param location string
 param tags object 
-@secure()
 param contactEmails string = ''
 param budgetConfig BudgetConfigType
 param policyConfig PolicyConfig

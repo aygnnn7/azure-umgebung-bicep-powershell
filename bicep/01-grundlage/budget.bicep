@@ -1,6 +1,5 @@
 targetScope = 'resourceGroup'
 
-@secure()
 param contactEmails string
 param budgetAmount int
 param budgetName string

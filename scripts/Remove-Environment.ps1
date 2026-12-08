@@ -4,7 +4,7 @@ Deletes the resource group of one environment (test or prod).
 
 .DESCRIPTION
 Deletes the resource group by its exact name. If the resource group has a lock,
-the script stops unless -RemoveLock is given.
+the script stops unless -RemoveLock is given. It also removes the budgets of the resource group, because Azure does not delete them together with the resource group.
 
 .EXAMPLE
 .\Remove-Environment.ps1 -Environment test -WhatIf
@@ -28,6 +28,7 @@ $ResourceGroupNames = @{
 $ResourceGroupName = $ResourceGroupNames[$Environment]
 
 $ResourceGroup = Get-AzResourceGroup -Name $ResourceGroupName -ErrorAction SilentlyContinue
+
 if (-not $ResourceGroup) {
     Write-Warning "Resource group $ResourceGroupName does not exist. Nothing to delete."
     return
