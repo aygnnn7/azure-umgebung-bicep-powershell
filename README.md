@@ -4,7 +4,7 @@ Die Sprachhaus Mainblick GmbH ist eine fiktive Sprachschule in Frankfurt am Main
 
 Für diese Firma wird eine Azure-Umgebung aufgebaut. Es gibt zwei Umgebungen: In der Test-Umgebung werden Änderungen zuerst getestet. Die Produktiv-Umgebung ist für die Kunden öffentlich erreichbar.
 
-**Status:** Teil 1 – Grundlage: in Arbeit
+**Status:** Teil 1 – Grundlage: fertig ([Dokumentation](docs/01-grundlage.md)). Als Nächstes: Teil 2 – Identität
 
 ## Architektur
 
@@ -14,7 +14,7 @@ Details: [Entwurf](docs/00-entwurf.md)
 
 ## Geplante Teile
 
-1. **Grundlage** – zwei Ressourcengruppen, Budget, Region-Policy, Resource Lock
+1. **Grundlage** – zwei Ressourcengruppen, Budget, Policies für Region und VM-Größe, Resource Lock, Skripte für Bereitstellung und Löschen
 2. **Identität** – Benutzer und Gruppen in Entra ID, Rollenzuweisungen nach der Zugriffsmatrix
 3. **Netzwerk** – VNet, zwei Subnetze, NSGs, NAT Gateway
 4. **Server & Storage** – Linux-VM im Subnetz web, Windows-Server-VM im Subnetz intern, Storage Account, Verbindungstests
@@ -28,4 +28,4 @@ Details: [Entwurf](docs/00-entwurf.md)
 
 ## Summary (English)
 
-This project builds an Azure environment for a fictional company that offers language courses. All resources are defined with Bicep and deployed with PowerShell. The same code builds a test and a production environment. Status: work in progress.
+This project builds an Azure environment for a fictional company that offers language courses. All resources are defined with Bicep and deployed with PowerShell. The same code builds a test and a production environment. Status: part 1 (foundation) is done, work in progress.

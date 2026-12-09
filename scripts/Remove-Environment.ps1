@@ -4,7 +4,8 @@ Deletes the resource group of one environment (test or prod).
 
 .DESCRIPTION
 Deletes the resource group by its exact name. If the resource group has a lock,
-the script stops unless -RemoveLock is given. It also removes the budgets of the resource group, because Azure does not delete them together with the resource group.
+the script stops unless -RemoveLock is given. The budget of the resource group
+is not deleted (see docs/01-grundlage.md, "Probleme und Lösungen").
 
 .EXAMPLE
 .\Remove-Environment.ps1 -Environment test -WhatIf
